@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aero Mini — Compact Desktop Air Purifier</title>
+  <meta name="description" content="Aero Mini is a compact, portable, and quiet desktop air purifier designed for desks, bedrooms, small rooms, and travel. Fresh air for every moment.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%235B9BD5'/><path d='M16 8 C20 12, 22 14, 16 24 C10 14, 12 12, 16 8Z' fill='white' opacity='0.9'/></svg>">
+</head>
+<body>
+
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo" aria-label="Aero home">Aero<span>.</span></a>
+
+      <ul class="nav__links" id="navLinks" role="list">
+        <li><a href="#features" class="nav__link" data-nav-link>Features</a></li>
+        <li><a href="#design" class="nav__link" data-nav-link>Design</a></li>
+        <li><a href="#benefits" class="nav__link" data-nav-link>Benefits</a></li>
+        <li><a href="#reviews" class="nav__link" data-nav-link>Reviews</a></li>
+        <li><a href="#cta" class="btn btn--primary nav__cta">Pre-order</a></li>
+      </ul>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       HERO SECTION
+       ============================================ -->
+  <section class="hero" id="hero">
+    <div class="hero__container">
+      <!-- Decorative extra blurred orb -->
+      <div style="position:absolute;width:200px;height:200px;background:radial-gradient(circle,rgba(255,255,255,0.3) 0%,transparent 70%);top:40%;left:10%;border-radius:50%;pointer-events:none;" aria-hidden="true"></div>
+
+      <div class="hero__badge">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15l-5-5 1.41-1.41L11 14.17l7.59-7.59L20 8l-9 9z"/></svg>
+        Designed for better air
+      </div>
+
+      <h1 class="hero__title">Fresh air for every moment.</h1>
+
+      <p class="hero__subtitle">A compact and intelligent air purifier designed to keep your personal space fresh, quiet, and comfortable.</p>
+
+      <div class="hero__actions">
+        <a href="#cta" class="btn btn--primary">Pre-order now</a>
+        <a href="#features" class="btn btn--secondary">Explore features</a>
+      </div>
+
+      <!-- Product Mockup + Floating Cards -->
+      <div class="hero__product" aria-label="Aero Mini product preview">
+        <!-- CSS Air Purifier -->
+        <div class="product-mockup" role="img" aria-label="Aero Mini air purifier device">
+          <div class="product-mockup__body">
+            <div class="product-mockup__vents">
+              <div class="product-mockup__vent"></div>
+              <div class="product-mockup__vent"></div>
+              <div class="product-mockup__vent"></div>
+              <div class="product-mockup__vent"></div>
+              <div class="product-mockup__vent"></div>
+              <div class="product-mockup__vent"></div>
+              <div class="product-mockup__vent"></div>
+              <div class="product-mockup__vent"></div>
+            </div>
+            <div class="product-mockup__display">
+              <span class="product-mockup__display-value">24</span>
+              <span class="product-mockup__display-label">PM2.5</span>
+            </div>
+            <div class="product-mockup__light"></div>
+          </div>
+          <div class="product-mockup__base"></div>
+          <div class="product-mockup__shadow"></div>
+        </div>
+
+        <!-- Floating Card: Air Quality -->
+        <div class="floating-card floating-card--air">
+          <div class="floating-card__icon floating-card__icon--green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <div class="floating-card__text">
+            <span class="floating-card__label">Air Quality</span>
+            <span class="floating-card__value">Excellent</span>
+          </div>
+        </div>
+
+        <!-- Floating Card: Noise Level -->
+        <div class="floating-card floating-card--noise">
+          <div class="floating-card__icon floating-card__icon--blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4"/><path d="M6 6v12"/><path d="M10 8v8"/><path d="M14 4v16"/><path d="M18 8v8"/><path d="M22 10v4"/></svg>
+          </div>
+          <div class="floating-card__text">
+            <span class="floating-card__label">Noise Level</span>
+            <span class="floating-card__value">18 dB</span>
+          </div>
+        </div>
+
+        <!-- Floating Card: Battery -->
+        <div class="floating-card floating-card--battery">
+          <div class="floating-card__icon floating-card__icon--amber">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="16" height="10" rx="2"/><line x1="22" y1="11" x2="22" y2="13"/><rect x="4" y="9" width="10" height="6" rx="1" fill="currentColor" opacity="0.3"/></svg>
+          </div>
+          <div class="floating-card__text">
+            <span class="floating-card__label">Battery</span>
+            <span class="floating-card__value">12 Hours</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       PRODUCT INTRODUCTION
+       ============================================ -->
+  <section class="intro section" id="design">
+    <div class="container">
+      <div class="intro__header reveal">
+        <h2 class="intro__title">Small device. Noticeably fresher space.</h2>
+        <p class="intro__desc">Aero Mini combines intelligent air monitoring, quiet performance, and portable design in one compact device.</p>
+      </div>
+
+      <div class="intro__stats">
+        <div class="stat-card reveal reveal-delay-1">
+          <div class="stat-card__value">99.9%</div>
+          <div class="stat-card__label">Particle Filtering</div>
+        </div>
+        <div class="stat-card reveal reveal-delay-2">
+          <div class="stat-card__value">18 dB</div>
+          <div class="stat-card__label">Silent Mode</div>
+        </div>
+        <div class="stat-card reveal reveal-delay-3">
+          <div class="stat-card__value">12 hr</div>
+          <div class="stat-card__label">Battery Life</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FEATURES SECTION
+       ============================================ -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="features__header reveal">
+        <h2 class="features__title">Designed around your everyday life.</h2>
+        <p class="features__desc">Simple technology that helps your personal space feel cleaner and more comfortable.</p>
+      </div>
+
+      <div class="features__grid">
+        <!-- Feature 1: Smart Air Monitoring -->
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="feature-card__visual feature-visual--air">
+            <div class="air-dashboard">
+              <div class="air-dashboard__gauge">
+                <span class="air-dashboard__gauge-value">24</span>
+                <span class="air-dashboard__gauge-unit">PM2.5</span>
+              </div>
+              <div class="air-dashboard__info">
+                <div class="air-dashboard__status">
+                  <span class="air-dashboard__status-dot"></span>
+                  Excellent
+                </div>
+                <div class="air-dashboard__graph">
+                  <svg viewBox="0 0 120 40" fill="none" aria-hidden="true">
+                    <path d="M0 30 Q10 25, 20 28 T40 22 T60 18 T80 20 T100 12 T120 8" stroke="#5B9BD5" stroke-width="2" fill="none" stroke-linecap="round"/>
+                    <path d="M0 30 Q10 25, 20 28 T40 22 T60 18 T80 20 T100 12 T120 8 L120 40 L0 40Z" fill="url(#graphGrad)" opacity="0.15"/>
+                    <defs>
+                      <linearGradient id="graphGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#5B9BD5"/>
+                        <stop offset="100%" stop-color="#5B9BD5" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+          <h3 class="feature-card__title">Smart Air Monitoring</h3>
+          <p class="feature-card__desc">Real-time sensors continuously monitor your surrounding air quality.</p>
+        </div>
+
+        <!-- Feature 2: Whisper Quiet Mode -->
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="feature-card__visual feature-visual--quiet">
+            <div class="quiet-display">
+              <div class="quiet-display__value">18 <span>dB</span></div>
+              <div class="quiet-display__waves" aria-hidden="true">
+                <div class="quiet-display__wave"></div>
+                <div class="quiet-display__wave"></div>
+                <div class="quiet-display__wave"></div>
+                <div class="quiet-display__wave"></div>
+                <div class="quiet-display__wave"></div>
+                <div class="quiet-display__wave"></div>
+                <div class="quiet-display__wave"></div>
+                <div class="quiet-display__wave"></div>
+              </div>
+              <div class="quiet-display__badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18.36 19.36a9 9 0 1 0-12.72 0"/><circle cx="12" cy="12" r="3"/></svg>
+                Quiet Mode Active
+              </div>
+            </div>
+          </div>
+          <h3 class="feature-card__title">Whisper Quiet Mode</h3>
+          <p class="feature-card__desc">Enjoy cleaner air while working, resting, or sleeping without distracting noise.</p>
+        </div>
+
+        <!-- Feature 3: Portable Design -->
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="feature-card__visual feature-visual--portable">
+            <div class="portable-travel-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+            </div>
+            <div class="portable-display">
+              <div class="portable-mini-mockup" role="img" aria-label="Aero Mini compact size"></div>
+              <div class="portable-dimensions">
+                <div class="portable-dim"><strong>H</strong> 16 cm</div>
+                <div class="portable-dim"><strong>W</strong> 8 cm</div>
+                <div class="portable-dim"><strong>Wt</strong> 350 g</div>
+              </div>
+            </div>
+          </div>
+          <h3 class="feature-card__title">Portable Design</h3>
+          <p class="feature-card__desc">Compact enough for your desk, bedroom, workspace, or travel bag.</p>
+        </div>
+
+        <!-- Feature 4: Long Battery Life -->
+        <div class="feature-card reveal reveal-delay-4">
+          <div class="feature-card__visual feature-visual--battery">
+            <div class="battery-display">
+              <div class="battery-icon" role="img" aria-label="Battery at 85 percent">
+                <div class="battery-icon__fill"></div>
+              </div>
+              <div class="battery-display__value">12 <span>hours</span></div>
+              <div class="battery-info-card">
+                <div class="battery-info-card__dot"></div>
+                <span class="battery-info-card__text">USB-C Fast Charge</span>
+              </div>
+            </div>
+          </div>
+          <h3 class="feature-card__title">Long Battery Life</h3>
+          <p class="feature-card__desc">Keep the air around you fresh for up to 12 hours on a single charge.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       BENEFITS SECTION
+       ============================================ -->
+  <section class="benefits section" id="benefits">
+    <div class="container">
+      <div class="benefits__grid">
+        <div class="benefits__content reveal">
+          <span class="benefits__label">Made for everyday spaces</span>
+          <h2 class="benefits__title">Clean air that fits naturally into your routine.</h2>
+          <p class="benefits__desc">Aero Mini is designed to work quietly in the places where you spend the most time.</p>
+
+          <ul class="benefits__list">
+            <li class="benefit-item">
+              <div class="benefit-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><polyline points="17 2 12 7 7 2"/></svg>
+              </div>
+              <span class="benefit-item__text">Perfect for your work desk</span>
+            </li>
+            <li class="benefit-item">
+              <div class="benefit-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>
+              </div>
+              <span class="benefit-item__text">Quiet enough for your bedroom</span>
+            </li>
+            <li class="benefit-item">
+              <div class="benefit-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+              </div>
+              <span class="benefit-item__text">Portable for work and travel</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="benefits__visual reveal reveal-delay-2" aria-label="Aero Mini product showcase">
+          <!-- Air particles -->
+          <div class="air-particle" aria-hidden="true"></div>
+          <div class="air-particle" aria-hidden="true"></div>
+          <div class="air-particle" aria-hidden="true"></div>
+          <div class="air-particle" aria-hidden="true"></div>
+          <div class="air-particle" aria-hidden="true"></div>
+          <div class="air-particle" aria-hidden="true"></div>
+
+          <!-- Large Product Mockup -->
+          <div class="product-mockup product-mockup--large" role="img" aria-label="Aero Mini device">
+            <div class="product-mockup__body">
+              <div class="product-mockup__vents">
+                <div class="product-mockup__vent"></div>
+                <div class="product-mockup__vent"></div>
+                <div class="product-mockup__vent"></div>
+                <div class="product-mockup__vent"></div>
+                <div class="product-mockup__vent"></div>
+                <div class="product-mockup__vent"></div>
+                <div class="product-mockup__vent"></div>
+                <div class="product-mockup__vent"></div>
+              </div>
+              <div class="product-mockup__display">
+                <span class="product-mockup__display-value">24</span>
+                <span class="product-mockup__display-label">PM2.5</span>
+              </div>
+              <div class="product-mockup__light"></div>
+            </div>
+            <div class="product-mockup__base"></div>
+            <div class="product-mockup__shadow"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       HOW IT WORKS
+       ============================================ -->
+  <section class="how-it-works section">
+    <div class="container">
+      <div class="how-it-works__header reveal">
+        <h2 class="how-it-works__title">Better air in three simple steps.</h2>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal reveal-delay-1">
+          <div class="step__number">1</div>
+          <h3 class="step__title">Place it anywhere</h3>
+          <p class="step__desc">Put Aero Mini on your desk, bedside table, or workspace.</p>
+        </div>
+        <div class="step reveal reveal-delay-2">
+          <div class="step__number">2</div>
+          <h3 class="step__title">Turn it on</h3>
+          <p class="step__desc">Choose automatic, silent, or performance mode.</p>
+        </div>
+        <div class="step reveal reveal-delay-3">
+          <div class="step__number">3</div>
+          <h3 class="step__title">Breathe comfortably</h3>
+          <p class="step__desc">The device continuously monitors and improves your surrounding air.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       REVIEWS SECTION
+       ============================================ -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <div class="reviews__header reveal">
+        <h2 class="reviews__title">Loved by people who value a calmer space.</h2>
+        <div class="reviews__rating">
+          <span class="reviews__rating-value">4.9</span>
+          <div class="reviews__stars" aria-label="4.9 out of 5 stars">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="reviews__grid">
+        <!-- Review 1 -->
+        <div class="review-card reveal reveal-delay-1">
+          <div class="review-card__quote" aria-hidden="true">&ldquo;</div>
+          <div class="review-card__stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="review-card__text">"Aero Mini has become a permanent part of my desk setup. It is quiet, compact, and easy to use."</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar review-card__avatar--1" aria-hidden="true">MR</div>
+            <div>
+              <div class="review-card__name">Mila Rodriguez</div>
+              <div class="review-card__role">Product Designer</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card reveal reveal-delay-2">
+          <div class="review-card__quote" aria-hidden="true">&ldquo;</div>
+          <div class="review-card__stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="review-card__text">"I use it beside my bed every night. The silent mode is genuinely comfortable."</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar review-card__avatar--2" aria-hidden="true">JK</div>
+            <div>
+              <div class="review-card__name">James Kim</div>
+              <div class="review-card__role">Software Engineer</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card reveal reveal-delay-3">
+          <div class="review-card__quote" aria-hidden="true">&ldquo;</div>
+          <div class="review-card__stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="review-card__text">"The design looks great in my workspace, and the air-quality display is very useful."</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar review-card__avatar--3" aria-hidden="true">SL</div>
+            <div>
+              <div class="review-card__name">Sophie Larsson</div>
+              <div class="review-card__role">Architect</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CTA SECTION
+       ============================================ -->
+  <section class="cta" id="cta">
+    <div class="cta__container reveal">
+      <!-- Small Product Mockup -->
+      <div class="cta__product" aria-hidden="true">
+        <div class="product-mockup">
+          <div class="product-mockup__body">
+            <div class="product-mockup__vents">
+              <div class="product-mockup__vent"></div>
+              <div class="product-mockup__vent"></div>
+              <div class="product-mockup__vent"></div>
+              <div class="product-mockup__vent"></div>
+              <div class="product-mockup__vent"></div>
+            </div>
+            <div class="product-mockup__display">
+              <span class="product-mockup__display-value">24</span>
+              <span class="product-mockup__display-label">PM2.5</span>
+            </div>
+            <div class="product-mockup__light"></div>
+          </div>
+          <div class="product-mockup__base"></div>
+          <div class="product-mockup__shadow"></div>
+        </div>
+      </div>
+
+      <h2 class="cta__title">Breathe better, wherever you are.</h2>
+      <p class="cta__desc">Bring cleaner and quieter air into your everyday space.</p>
+      <div class="cta__actions">
+        <a href="#" class="btn btn--primary" aria-label="Get Aero Mini (presentational only)">Get Aero Mini</a>
+        <span class="cta__price">Starting at $129</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <!-- Brand Column -->
+        <div class="footer__brand">
+          <div class="footer__brand-name">Aero<span>.</span></div>
+          <p class="footer__brand-desc">A compact and intelligent air purifier designed to keep your personal space fresh, quiet, and comfortable.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Twitter">
+              <svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#1B2A4A"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Product Links -->
+        <div>
+          <h4 class="footer__col-title">Product</h4>
+          <ul class="footer__col-links">
+            <li><a href="#features" class="footer__col-link">Features</a></li>
+            <li><a href="#design" class="footer__col-link">Specifications</a></li>
+            <li><a href="#reviews" class="footer__col-link">Reviews</a></li>
+            <li><a href="#cta" class="footer__col-link">Pre-order</a></li>
+          </ul>
+        </div>
+
+        <!-- Company Links -->
+        <div>
+          <h4 class="footer__col-title">Company</h4>
+          <ul class="footer__col-links">
+            <li><a href="#" class="footer__col-link">About</a></li>
+            <li><a href="#" class="footer__col-link">Careers</a></li>
+            <li><a href="#" class="footer__col-link">Press</a></li>
+            <li><a href="#" class="footer__col-link">Blog</a></li>
+          </ul>
+        </div>
+
+        <!-- Support Links -->
+        <div>
+          <h4 class="footer__col-title">Support</h4>
+          <ul class="footer__col-links">
+            <li><a href="#" class="footer__col-link">Help Center</a></li>
+            <li><a href="#" class="footer__col-link">Contact</a></li>
+            <li><a href="#" class="footer__col-link">Shipping</a></li>
+            <li><a href="#" class="footer__col-link">Returns</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Aero. Concept product website for demonstration purposes.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
